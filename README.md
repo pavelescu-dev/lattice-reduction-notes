@@ -1,6 +1,6 @@
 # lattice-reduction-notes
 
-Personal notes on lattice reduction algorithms (LLL, BKZ) as applied to
+Personal working notes on lattice reduction algorithms (LLL, BKZ) as applied to
 reducing unit cells of crystal structures before DFT simulation. Partly a
 study log, partly a ref I keep in my git for offline access.
 
